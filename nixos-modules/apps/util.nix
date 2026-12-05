@@ -57,7 +57,7 @@ in {
       ]
       ++ lib.lists.optionals cfg.networking.enable [
         nmap # provides ncat
-        unstable.gost # better socat
+        unstable.hysteria
         bind.dnsutils
         tcpdump
         wireshark
