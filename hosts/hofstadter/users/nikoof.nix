@@ -108,7 +108,9 @@
     # Productivity
     anki-bin
     obsidian
-    zotero
+
+    # Firefox esr 140 which it depends on is marked insecure :/
+    # zotero
     rnote
     restream
 
@@ -142,5 +144,7 @@
 
     prismlauncher
     gitlab-ci-local
+
+    codex
   ];
 }

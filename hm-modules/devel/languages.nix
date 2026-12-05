@@ -42,7 +42,6 @@ in {
             types-beautifulsoup4
             protobuf
             numpy
-            nptyping
             pandas
             pandas-stubs
             xlrd

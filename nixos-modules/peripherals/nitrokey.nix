@@ -18,7 +18,7 @@ in {
       # required for pam_u2f; make sure to add `disable-ccid` to
       # ~/.gpg/scdaemon.conf to prevent conflicts between pcscd and gpg-agent
       services.pcscd.enable = true;
-      services.dbus.packages = [pkgs.gcr];
+      services.dbus.packages = [pkgs.gcr_4];
 
       environment.systemPackages = with pkgs; [
         unstable.pynitrokey
