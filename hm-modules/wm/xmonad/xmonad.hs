@@ -209,7 +209,7 @@ myKeys conf =
         ("M-v", spawn "mpv ~/videos/memes/Vineboomsoundeffect.m4a"),
         -- Apps <M-a> (mostly)
         ("M-w", kill),
-        ("M-a b", spawn "chromium"),
+        ("M-a b", spawn "librewolf"),
         ("M-a s", spawn "spotify"),
         ("M-a n", spawn "neovide"),
         -- Messaging apps <M-x>

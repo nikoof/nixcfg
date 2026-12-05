@@ -148,16 +148,16 @@ in {
         "image/jpeg" = ["sxiv.desktop"];
         "image/gif" = ["sxiv.desktop"];
 
-        "x-scheme-handler/http" = ["chromium-browser.desktop"];
-        "x-scheme-handler/https" = ["chromium-browser.desktop"];
-        "x-scheme-handler/chrome" = ["chromium-browser.desktop"];
-        "text/html" = ["chromium-browser.desktop"];
-        "application/x-extension-htm" = ["chromium-browser.desktop"];
-        "application/x-extension-html" = ["chromium-browser.desktop"];
-        "application/x-extension-shtml" = ["chromium-browser.desktop"];
-        "application/xhtml+xml" = ["chromium-browser.desktop"];
-        "application/x-extension-xhtml" = ["chromium-browser.desktop"];
-        "application/x-extension-xht" = ["chromium-browser.desktop"];
+        "x-scheme-handler/http" = ["librewolf.desktop"];
+        "x-scheme-handler/https" = ["librewolf.desktop"];
+        "x-scheme-handler/chrome" = ["librewolf.desktop"];
+        "text/html" = ["librewolf.desktop"];
+        "application/x-extension-htm" = ["librewolf.desktop"];
+        "application/x-extension-html" = ["librewolf.desktop"];
+        "application/x-extension-shtml" = ["librewolf.desktop"];
+        "application/xhtml+xml" = ["librewolf.desktop"];
+        "application/x-extension-xhtml" = ["librewolf.desktop"];
+        "application/x-extension-xht" = ["librewolf.desktop"];
         "x-scheme-handler/settings" = ["io.elementary.switchboard.desktop"];
         "x-scheme-handler/mailto" = ["userapp-Thunderbird-IVBPY2.desktop"];
         "message/rfc822" = ["userapp-Thunderbird-IVBPY2.desktop"];
@@ -166,16 +166,16 @@ in {
       };
 
       associations.added = {
-        "x-scheme-handler/http" = ["chromium-browser.desktop;"];
-        "x-scheme-handler/https" = ["chromium-browser.desktop;"];
-        "x-scheme-handler/chrome" = ["chromium-browser.desktop;"];
-        "text/html" = ["chromium-browser.desktop;"];
-        "application/x-extension-htm" = ["chromium-browser.desktop;"];
-        "application/x-extension-html" = ["chromium-browser.desktop;"];
-        "application/x-extension-shtml" = ["chromium-browser.desktop;"];
-        "application/xhtml+xml" = ["chromium-browser.desktop;"];
-        "application/x-extension-xhtml" = ["chromium-browser.desktop;"];
-        "application/x-extension-xht" = ["chromium-browser.desktop;"];
+        "x-scheme-handler/http" = ["librewolf.desktop;"];
+        "x-scheme-handler/https" = ["librewolf.desktop;"];
+        "x-scheme-handler/chrome" = ["librewolf.desktop;"];
+        "text/html" = ["librewolf.desktop;"];
+        "application/x-extension-htm" = ["librewolf.desktop;"];
+        "application/x-extension-html" = ["librewolf.desktop;"];
+        "application/x-extension-shtml" = ["librewolf.desktop;"];
+        "application/xhtml+xml" = ["librewolf.desktop;"];
+        "application/x-extension-xhtml" = ["librewolf.desktop;"];
+        "application/x-extension-xht" = ["librewolf.desktop;"];
         "x-scheme-handler/settings" = ["io.elementary.switchboard.desktop;"];
         "x-scheme-handler/mailto" = ["userapp-Thunderbird-IVBPY2.desktop;"];
         "x-scheme-handler/mid" = ["userapp-Thunderbird-IVBPY2.desktop;"];
